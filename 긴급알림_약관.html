@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" rel="stylesheet">
+    <title>긴급알림 약관</title>
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; font-family:"Pretendard",-apple-system,BlinkMacSystemFont,sans-serif; -webkit-font-smoothing:antialiased; }
+        html, body { height:100%; background:#fff; color:#111827; }
+        .tab-bar { position:fixed; top:0; left:0; right:0; z-index:100; background:#fff; border-bottom:1px solid #f0f2f4; display:flex; padding:0 20px; }
+        .tab-btn { flex:1; padding:16px 0 14px; font-size:15px; font-weight:500; color:#adb5bd; background:none; border:none; border-bottom:2px solid transparent; cursor:pointer; font-family:"Pretendard",sans-serif; letter-spacing:-0.2px; transition:all 0.2s; margin-bottom:-1px; }
+        .tab-btn.active { color:#111827; font-weight:700; border-bottom:2px solid #111827; }
+        .tab-content { display:none; padding:72px 20px 60px; }
+        .tab-content.active { display:block; }
+        .terms-title { font-size:20px; font-weight:800; color:#111827; margin-bottom:28px; letter-spacing:-0.5px; }
+        .article { margin-bottom:28px; }
+        .article-title { font-size:14px; font-weight:700; color:#111827; margin-bottom:10px; }
+        .article-body { font-size:13px; color:#4e5968; line-height:1.8; }
+        .article-body p { margin-bottom:6px; }
+        .article-body p:last-child { margin-bottom:0; }
+        .terms-table { width:100%; border-collapse:collapse; margin:10px 0; font-size:12px; }
+        .terms-table th, .terms-table td { border:1px solid #e5e8eb; padding:10px 12px; text-align:left; line-height:1.5; }
+        .terms-table th { background:#f8fafc; font-weight:700; color:#374151; width:90px; }
+        .terms-table td { color:#4e5968; }
+        .terms-footer { margin-top:32px; padding:16px; background:#f8fafc; border-radius:12px; font-size:12px; color:#6b7684; line-height:1.7; }
+        .divider { height:1px; background:#f2f4f6; margin:20px 0; }
+    </style>
+</head>
+<body>
+
+    <div class="tab-bar">
+        <button class="tab-btn active" onclick="switchTab('service')">서비스 이용약관</button>
+        <button class="tab-btn" onclick="switchTab('privacy')">개인정보 제3자 제공</button>
+    </div>
+
+    <!-- 탭 1: 서비스 이용약관 -->
+    <div id="tab-service" class="tab-content active">
+        <div class="terms-title">긴급알림 서비스 이용약관</div>
+
+        <div class="article">
+            <div class="article-title">제1조 (목적)</div>
+            <div class="article-body">
+                <p>이 약관은 주식회사 지앤톡(이하 "회사")이 수자인 앱(이하 "앱") 내에서 제공하는 긴급알림 서비스(이하 "서비스")의 이용과 관련하여, 회사와 이용자 간의 권리·의무 및 책임사항, 기타 필요한 사항을 규정함을 목적으로 합니다.</p>
+            </div>
+        </div>
+
+        <div class="article">
+            <div class="article-title">제2조 (용어의 정의)</div>
+            <div class="article-body">
+                <p>이 약관에서 사용하는 용어의 정의는 다음과 같습니다.</p>
+                <p>① "서비스"란 회사가 앱 내에서 제공하는 긴급알림 서비스로, ARS 전화·문자·앱 푸시를 통한 긴급알림 발송 기능을 포함한 일체의 서비스를 말합니다.</p>
+                <p>② "이용자"란 이 약관에 동의하고 서비스를 이용하는 입주민을 말합니다.</p>
+                <p>③ "긴급알림"이란 재난·화재·정전·침수 등 긴급상황 발생 시 관리사무소가 입주민에게 발송하는 알림을 말합니다.</p>
+                <p>④ "3Way 알림"이란 ARS 전화, 문자, 앱 푸시 3가지 채널을 통해 동시에 알림을 발송하는 방식을 말합니다.</p>
+                <p>⑤ "CS"란 서비스 이용 과정에서 발생하는 고객 문의, 불편 사항 처리 등 고객지원 업무를 말합니다.</p>
+            </div>
+        </div>
+
+        <div class="article">
+            <div class="article-title">제3조 (약관의 게시 및 변경)</div>
+            <div class="article-body">
+                <p>① 회사는 이 약관의 내용을 이용자가 확인할 수 있도록 앱 내 서비스 동의 화면 및 서비스 제공사인 (주)지앤톡 대표 홈페이지에 게시합니다.</p>
+                <p>② 회사는 관련 법령을 위반하지 않는 범위 내에서 이 약관을 개정할 수 있습니다.</p>
+                <p>③ 약관을 개정할 경우 시행 일자로부터 최소 7일 전에 앱 내 공지 또는 개별 알림을 통해 고지합니다. 이용자에게 불리한 변경의 경우 최소 30일 전에 고지합니다.</p>
+                <p>④ 이용자가 개정 약관에 동의하지 않을 경우 서비스 이용이 제한됩니다.</p>
+            </div>
+        </div>
+
+        <div class="article">
+            <div class="article-title">제4조 (서비스의 내용)</div>
+            <div class="article-body">
+                <p>① 긴급알림 발송: 재난·화재·정전·침수 등 긴급상황 발생 시 ARS 전화·문자·앱 푸시로 입주민에게 신속히 전달합니다.</p>
+                <p>② 실시간 수신 확인: 알림 수신 여부를 실시간으로 파악하고 미인지자에게 선택적으로 재발송합니다.</p>
+                <p>③ 알림 이력 관리: 발송된 긴급알림 내역을 최근 1년간 앱 내에서 확인할 수 있습니다.</p>
+                <p>④ 고객지원(CS): 서비스 이용 중 발생하는 문의 및 불편사항을 회사((주)지앤톡)가 직접 처리합니다.</p>
+                <p>⑤ 회사는 운영 정책에 따라 서비스 일부 내용을 변경하거나 추가할 수 있으며, 이 경우 사전에 공지합니다.</p>
+            </div>
+        </div>
+
+        <div class="article">
+            <div class="article-title">제5조 (서비스 이용 조건)</div>
+            <div class="article-body">
+                <p>① 서비스는 앱 회원으로 가입된 이용자가 본 이용약관 및 개인정보 제3자 제공 동의에 모두 동의한 경우에 한하여 이용할 수 있습니다.</p>
+                <p>② 서비스는 무료로 제공되며, 별도의 이용 요금은 부과되지 않습니다. 단, 이용자의 통신 환경에 따른 데이터 요금은 이용자가 부담합니다.</p>
+                <p>③ 이용자는 본인 명의의 스마트폰 및 앱 계정으로만 서비스를 이용하여야 하며, 타인에게 서비스 이용 권한을 양도하거나 공유할 수 없습니다.</p>
+            </div>
+        </div>
+
+        <div class="article">
+            <div class="article-title">제6조 (서비스 이용 제한 및 중단)</div>
+            <div class="article-body">
+                <p>① 회사는 다음 각 호에 해당하는 경우 서비스 제공을 제한하거나 중단할 수 있습니다.</p>
+                <p>1. 서비스를 비정상적인 방법으로 이용하거나 시스템 운영을 방해하는 경우</p>
+                <p>2. 타인의 명의 또는 정보를 도용하여 서비스를 이용하는 경우</p>
+                <p>3. 서비스를 통해 불법적인 행위를 하거나 타인에게 피해를 주는 경우</p>
+                <p>4. 기타 관련 법령 또는 이 약관을 위반한 경우</p>
+                <p>② 회사는 시스템 정기점검, 서버 교체, 네트워크 장애, 천재지변 등의 사유로 서비스를 일시 중단할 수 있으며, 가능한 범위 내에서 사전 공지합니다.</p>
+            </div>
+        </div>
+
+        <div class="article">
+            <div class="article-title">제7조 (이용자의 의무)</div>
+            <div class="article-body">
+                <p>① 이용자는 허위 정보 입력, 타인 정보 도용, 서비스 운영 방해, 불법 정보 유통 등의 행위를 하여서는 안 됩니다.</p>
+                <p>② 이용자는 서비스 가입 시 등록한 정보에 변경이 있을 경우 즉시 앱 내에서 수정하여야 하며, 미수정으로 인한 불이익은 이용자 본인이 책임집니다.</p>
+            </div>
+        </div>
+
+        <div class="article">
+            <div class="article-title">제8조 (회사의 의무)</div>
+            <div class="article-body">
+                <p>① 회사는 관련 법령 및 이 약관이 정하는 바에 따라 지속적이고 안정적인 서비스를 제공하기 위해 최선을 다합니다.</p>
+                <p>② 회사는 이용자의 불만 사항 및 의견을 신속하게 처리하며, 이용자의 개인정보를 관련 법령 및 개인정보 처리방침에 따라 안전하게 관리합니다.</p>
+                <p>③ 회사는 서비스와 관련하여 취득한 이용자의 정보를 본인의 동의 없이 제3자에게 제공하지 않습니다. 단, 개인정보 제3자 제공 동의 항목에 해당하는 경우는 제외합니다.</p>
+            </div>
+        </div>
+
+        <div class="article">
+            <div class="article-title">제9조 (개인정보의 수집 및 이용)</div>
+            <div class="article-body">
+                <p>회사는 서비스 제공을 위해 필요한 최소한의 개인정보를 수집하며, 수집된 정보는 서비스 제공 목적 이외에는 사용하지 않습니다.</p>
+            </div>
+            <table class="terms-table" style="margin-top:10px;">
+                <tr><th>수집 항목</th><td>이용 목적</td></tr>
+                <tr><th>전화번호</th><td>긴급알림 ARS 전화·문자 발송</td></tr>
+                <tr><th>세대 정보(동호수)</th><td>회원 식별 및 서비스 이용 확인, CS 처리</td></tr>
+            </table>
+        </div>
+
+        <div class="article">
+            <div class="article-title">제10조 (책임의 제한)</div>
+            <div class="article-body">
+                <p>① 회사는 천재지변 등 불가항력, 이용자의 귀책 사유, 기간통신사업자의 회선 장애 등으로 인한 서비스 장애에 대해 책임을 지지 않습니다.</p>
+                <p>② 회사는 무료로 제공되는 서비스와 관련하여 관련 법령에 특별한 규정이 없는 한 책임을 지지 않습니다.</p>
+                <p>③ 이용자의 과실이 인정되는 경우 회사의 책임은 그 범위 내에서 제한됩니다.</p>
+            </div>
+        </div>
+
+        <div class="article">
+            <div class="article-title">제11조 (서비스 해지 및 탈퇴)</div>
+            <div class="article-body">
+                <p>① 이용자는 언제든지 앱 내 설정 메뉴 또는 고객센터를 통해 서비스 이용을 해지할 수 있습니다.</p>
+                <p>② 서비스 해지 시 긴급알림 수신이 즉시 중단됩니다.</p>
+                <p>③ 해지 후 재가입 시에는 약관 동의 절차를 다시 진행하여야 합니다.</p>
+            </div>
+        </div>
+
+        <div class="article">
+            <div class="article-title">제12조 (분쟁 해결 및 관할법원)</div>
+            <div class="article-body">
+                <p>① 서비스 이용과 관련한 분쟁에 대해 회사와 이용자는 원만한 해결을 위해 성실히 협의합니다.</p>
+                <p>② 협의가 이루어지지 않을 경우 「콘텐츠산업 진흥법」 제29조에 따른 콘텐츠분쟁조정위원회에 조정을 신청할 수 있습니다.</p>
+                <p>③ 소송이 제기될 경우 관할법원은 민사소송법에 따른 법원으로 합니다.</p>
+            </div>
+        </div>
+
+        <div class="article">
+            <div class="article-title">제13조 (고객센터)</div>
+            <div class="article-body">
+                <p>운영사: (주)지앤톡</p>
+                <p>고객센터: 02-2038-0995</p>
+                <p>이메일: support@gntalk.co.kr</p>
+                <p>운영시간: 평일 09:00 ~ 18:00 (주말·공휴일 제외)</p>
+            </div>
+        </div>
+
+        <div class="terms-footer">
+            공고일: 2026년 07월 01일<br>
+            시행일: 2026년 07월 20일
+        </div>
+    </div>
+
+    <!-- 탭 2: 개인정보 제3자 제공 동의 -->
+    <div id="tab-privacy" class="tab-content">
+        <div class="terms-title">개인정보 제3자 제공 동의</div>
+
+        <div class="article">
+            <div class="article-body">
+                <p>긴급알림 서비스 제공을 위해 다음과 같이 귀하의 개인정보를 제3자에게 제공합니다. 동의를 거부할 권리가 있으며, 거부 시 서비스 이용이 제한될 수 있습니다.</p>
+            </div>
+        </div>
+
+        <table class="terms-table">
+            <tr><th>제공받는 자</th><td><strong>(주)지앤톡</strong></td></tr>
+            <tr><th>제공 목적</th><td>긴급알림 서비스 제공 및 관리</td></tr>
+            <tr><th>제공 항목</th><td>동호수, 전화번호</td></tr>
+            <tr><th>보유 기간</th><td>서비스 해지 시까지</td></tr>
+        </table>
+
+        <p style="font-size:12px; color:#6b7684; line-height:1.7; margin-top:14px;">※ 제공된 개인정보는 상기 목적 외의 용도로 이용되지 않으며, 개인정보 보호법에 따라 안전하게 관리됩니다.</p>
+
+        <div class="terms-footer" style="margin-top:24px;">
+            공고일: 2026년 07월 01일<br>
+            시행일: 2026년 07월 20일
+        </div>
+    </div>
+
+    <script>
+        function switchTab(tab) {
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+            document.getElementById('tab-' + tab).classList.add('active');
+            event.target.classList.add('active');
+            window.scrollTo(0, 0);
+        }
+        const params = new URLSearchParams(window.location.search);
+        if (params.get('tab') === 'privacy') {
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+            document.getElementById('tab-privacy').classList.add('active');
+            document.querySelectorAll('.tab-btn')[1].classList.add('active');
+        }
+    </script>
+</body>
+</html>
